@@ -44,10 +44,10 @@ half): Common (Comum) 9.2% chest / 4.6% barrel; Uncommon (Incomum) 4.4% / 2.2%; 
 - **Workshops**: seats, wheels and wrench (Common), blowtorch (Uncommon), engine, repair kit and jumper pack (Rare).
   Seats: Car Seat, Sport Seat, Vintage Seat and the generic seat (34 colours); wheels: only offroad and vintage; engines:
   the 5 of the 8 cars; nothing of the police.
-- **Gas stations**: only IV's jerry can, **always full** (1 bucket of lava), Uncommon (chest 4.4% / barrel 2.2%).
+- **Gas stations**: only IV's jerry can, **always full** (1 bucket of lava), chest 10% (1 in 10) / barrel 5% (since 1.0.1; it was Uncommon, 4.4% / 2.2%).
 - The repair kit is 10% more common than the engine and the jumper pack (chest 2.2% / barrel 1.1% against 2.0% / 1.0%).
 - On average, per city: ~4.4 seats, ~4.4 wheels, ~4.4 wrenches, ~2 blowtorches, ~1 engine, ~1.1 repair kit, ~1 jumper
-  pack and ~0.6 jerry can (always full).
+  pack and ~1.3 jerry can (always full).
 
 ## Parking bays
 | Structure | Bays | Where |

@@ -2,6 +2,9 @@
 
 All dates are 2026. Details and test results of each version: `docs/TESTING.md`.
 
+## 1.0.1 — 2026-11-30
+- The full jerry can is more common at the gas stations: 10% per chest (was 4.4%) and 5% per barrel (was 2.2%); about 1.7 per gas station and 1.3 per city (was 0.75 and 0.59).
+
 ## 1.0.0 — 2026-11-19
 First release. The same game content as 0.9.5; `neoforge.mods.toml` gains the project's page, issue tracker, credits and an icon (`icon.png`); it requires Abandoned Modern City 1.0.0 or newer (the dependency said 0.1.0, a development version that was never released).
 What the mod does: abandoned Immersive Vehicles cars (8 models, 9% per parking bay, 59 bays in 11 AMC structures; police

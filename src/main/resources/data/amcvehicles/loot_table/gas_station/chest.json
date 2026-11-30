@@ -18,13 +18,13 @@
               }
             }
           ],
-          "weight": 440,
-          "quality": 110
+          "weight": 1000,
+          "quality": 250
         },
         {
           "type": "minecraft:empty",
-          "weight": 9560,
-          "quality": -110
+          "weight": 9000,
+          "quality": -250
         }
       ]
     }

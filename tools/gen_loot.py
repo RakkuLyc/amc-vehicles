@@ -30,7 +30,8 @@ SCALE = 10000
 # Per-item adjustment over the class chance (the user's request, 2026-11-17): the repair kit is a little more common
 # than the engine and the jumper pack, which are Rare too (barrel 1.1% against 1.0%; chest 2.2% against 2.0%). The
 # draws are independent: there is no competition between the items, this only orders them.
-ITEM_MULT = {"repairkit": 1.1}
+# The full jerry can (2026-11-30, the user's request): chest 10% (1 in 10), barrel 5% (half of the chest, BARREL_MULT).
+ITEM_MULT = {"repairkit": 1.1, "jerrycan_full": 1000 / 440}
 
 # The class of each item (the user's choice for blowtorch, repair kit, jumper pack and the two jerry cans; my proposal,
 # approved, for seats, wheels and engine).
