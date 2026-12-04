@@ -16,7 +16,7 @@ generation, and accepts only IV 24.x.
 - **Police cars only at the police station** (and only them there): Mercedes (`_police`/`_police2`), Cagouille and
   Mustang, 1/3 each.
 - Always: **flat battery** (0.7.3; a jumper pack is needed), **no engine, no wheels** (no spare wheel either), **no
-  seats**, **60% of fuel** of each model's tank (15% from 0.7.4 to 1.0.2, 10% until 0.7.3) and, on the dashboard, **only a speedometer (km/h) and
+  seats**, **60% of fuel** of each model's tank (15% from 0.7.4 to 1.0.0, 10% until 0.7.3) and, on the dashboard, **only a speedometer (km/h) and
   a fuel gauge**. They rest on the support blocks the model itself shows when the wheels are missing.
 - Drawn: hood, trunk (the Scout's tailgate; the Mustang has none) and each side door (the Station Wagon has 4), each
   open or closed with 50%, separately.
@@ -29,9 +29,9 @@ generation, and accepts only IV 24.x.
 - `mts:fuelpump` pumps (IV's own) always at the gas stations: 8 at the gas station (2 at each island) and 2 at the small
   gas station (`docs/spots/bombas_propostas.png`). **50% empty; the others with 1, 2, 3 or 4 buckets of lava** (the same
   chance each, 12.5%; ~1.25 bucket per pump, ~9 per city; the most was 3 until 0.7.12).
-- **Wheel damage factor 5.0** (`DamageBalance`, since 1.0.3, the author's request): IV's `damage.wheelDamageFactor` (1.0) is set in memory when a server starts and put back when it stops, and put back around IV's saves of `mtsconfig.json` like the lava; the file is not changed. Each wheel hurts a creature it touches by factor x velocity x mass / 1000 (IV's vanilla hurt cooldown applies; cars with no wheels do not hurt). Not tested in the game yet.
-- **Same fuel consumption in the engines of the 8 cars** since 1.0.3 (`EngineBalance`, `mixin/PartEngineMixin`): the M102, FE428, AMC I4 and Escargot I6 burn 1.4 like the Camaro's V8 (`fuelConsumption`, set when IV loads the engine; not saved with the part, so cars already in a world follow too). Tested in the game by the author.
-- **Lava yields 0.23** as an engine fuel (gasoline, diesel and avgas) since 1.0.3 (0.10 in 1.0.2, 0.05 from 0.7.12 to 1.0.1; the author's choice after testing). The analysis of 1.0.2 (`docs/consumo_proposta.md`, with the Mercedes' consumption of 0.9; with every engine at 1.4 the same scarcity is ~1.5x the potency): a hop between
+- **Wheel damage factor 5.0** (`DamageBalance`, since 1.0.1, the author's request): IV's `damage.wheelDamageFactor` (1.0) is set in memory when a server starts and put back when it stops, and put back around IV's saves of `mtsconfig.json` like the lava; the file is not changed. Each wheel hurts a creature it touches by factor x velocity x mass / 1000 (IV's vanilla hurt cooldown applies; cars with no wheels do not hurt). Not tested in the game yet.
+- **Same fuel consumption in the engines of the 8 cars** since 1.0.1 (`EngineBalance`, `mixin/PartEngineMixin`): the M102, FE428, AMC I4 and Escargot I6 burn 1.4 like the Camaro's V8 (`fuelConsumption`, set when IV loads the engine; not saved with the part, so cars already in a world follow too). Tested in the game by the author.
+- **Lava yields 0.23** as an engine fuel (gasoline, diesel and avgas) since 1.0.1 (0.05 from 0.7.12 to 1.0.0; the author's choice after testing). The analysis (`docs/consumo_proposta.md`, with the Mercedes' consumption of 0.9; with every engine at 1.4 the same scarcity is ~1.5x the potency): a hop between
   two cities (~2,191 blocks by road, median; `docs/consumo_proposta.md`) takes ~8 to ~12 buckets, and the pumps and jerry
   cans of one AMC 2.0.0 city hold ~20, so one city's fuel carries a car to the next (the user's criterion; the blocks
   per bucket at 1.0 is not measured yet: 1,750 to 2,850 assumed). The mod sets this when a server starts (or

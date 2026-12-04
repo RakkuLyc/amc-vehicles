@@ -26,7 +26,7 @@ Highwayman and Station Wagon of the **Official Automobile Pack** (OAmP, mod id `
 
 ## The user's decisions (2026-11-16)
 - **State of the Mercedes, always**: no engine, no wheels, no seats, **60% of gasoline** (10% until 0.7.3, 15% from 0.7.4 to
-  1.0.2; 60% since 1.0.3, the user's request on 2026-12-04), **speedometer (km/h) and fuel gauge** on the dashboard.
+  1.0.0; 60% since 1.0.1, the user's request on 2026-12-04), **speedometer (km/h) and fuel gauge** on the dashboard.
 - **Drawn**: hood open and trunk open (each separately; 50% each, my value, to be confirmed) and **each side door open
   or closed, 50% the left and 50% the right, separately** (the user's request, 2026-11-16).
 - **Colours**: the 15 civilian ones drawn with the same chance; `_police` and `_police2` **only at the police station**
@@ -132,14 +132,15 @@ the e-mail) until GitHub Support removes them.
 left pending by the user (it waits for his tests and his 4 answers; no fix proposed). Lava at 0.35 was removed in 0.7.5
 (2026-11-17), but the `mtsconfig.json` of his instance kept 0.35 written by IV: see "Balance".
 
-## 1.0.3 (2026-12-04, tested and approved by the user)
+## 1.0.1 (2026-12-04, tested and approved by the user; the next public release)
+The work of the internal versions 1.0.1 (jerry can 10%/5%), 1.0.2 and 1.0.3 is one public release, numbered 1.0.1.
 - Cars spawn with **60%** of the tank (`Vehicles.FUEL_FRACTION`); lava potency **0.23** (`FuelBalance.LAVA`, the user's choice
   after testing the temporary jars 0.65, 0.31 and 0.23; the analysis is in `docs/consumo_proposta.md`, measured with
   `tools/medidas/Meas2.java`: highways of AMC 2.0.0 median 1,342 blocks, ~2,191 by road centre to centre; ~20 buckets of fuel
   per city). `EngineBalance` + `mixin/PartEngineMixin`: M102, FE428, AMC I4 and Escargot I6 at the V8's 1.4 consumption.
 - Wheel damage to mobs (IV: `wheelDamageFactor x velocity x mass / 1000` per wheel, with the vanilla hurt cooldown): the mod
   sets `damage.wheelDamageFactor` to **5.0** in memory (`DamageBalance`, same way as `FuelBalance`; the user's request on
-  2026-12-04, in the same 1.0.3 jar, version kept). Waiting for the user's test of the damage.
+  2026-12-04, in the same jar). Waiting for the user's test of the damage.
 
 ## Models (`Cars`, `Vehicles`; stage 5)
 - **Table** (`Cars.java`, no Minecraft classes): for each model the key of the commands, the pack and the name, the

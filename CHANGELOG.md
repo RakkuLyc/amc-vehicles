@@ -2,23 +2,19 @@
 
 All dates are 2026. Details and test results of each version: `docs/TESTING.md`.
 
-## 1.0.3 — 2026-12-04
+## 1.0.1 — 2026-12-04
+Fuel, engines and wheel damage. Game content otherwise the same as 1.0.0.
 - Cars spawn with 60% of their tank (was 15%).
-- Wheel damage to creatures: IV's `damage.wheelDamageFactor` is 5.0 while a server runs with the mod (was 1.0), in memory only like the lava (`DamageBalance`); each wheel hurts a creature it touches by factor x velocity x mass / 1000.
-- Lava as an engine fuel yields 0.23 (was 0.10), chosen by the author after testing.
-- The engines of the Mercedes, Station Wagon, Mustang, Scout, Cagouille, Escargot and Luxorama burn fuel like the V8 of the Camaro and the Highwayman (fuelConsumption 1.4; the Scout's AMC I4 was 0.5, the M102 0.9, the FE428 1.35, the Escargot I6 1.0). A new mixin (`PartEngineMixin`) sets it every time IV loads such an engine.
-
-## 1.0.2 — 2026-12-04
-- Lava as an engine fuel yields 0.10 (was 0.05): the fuel of one city (pumps and jerry cans, ~20 buckets) is meant to be enough to drive to the next city. Calculation and assumptions: `docs/consumo_proposta.md`.
-
-## 1.0.1 — 2026-11-30
+- Lava as an engine fuel yields 0.23 (was 0.05): one city's fuel is meant to be enough to drive to the next city. Calculation and assumptions: `docs/consumo_proposta.md`.
+- The engines of the Mercedes, Station Wagon, Mustang, Scout, Cagouille, Escargot and Luxorama burn fuel like the V8 of the Camaro and the Highwayman (`fuelConsumption` 1.4; the Scout's AMC I4 was 0.5, the M102 0.9, the FE428 1.35, the Escargot I6 1.0). A new mixin (`PartEngineMixin`) sets it every time Immersive Vehicles loads such an engine.
+- Wheel damage to creatures: Immersive Vehicles' `damage.wheelDamageFactor` is 5.0 while a server runs with the mod (was 1.0), in memory only like the lava; each wheel hurts a creature it touches by factor x velocity x mass / 1000.
 - The full jerry can is more common at the gas stations: 10% per chest (was 4.4%) and 5% per barrel (was 2.2%); about 1.7 per gas station and 1.3 per city (was 0.75 and 0.59).
 
 ## 1.0.0 — 2026-11-19
 First release. The same game content as 0.9.5; `neoforge.mods.toml` gains the project's page, issue tracker, credits and an icon (`icon.png`); it requires Abandoned Modern City 1.0.0 or newer (the dependency said 0.1.0, a development version that was never released).
 What the mod does: abandoned Immersive Vehicles cars (8 models, 9% per parking bay, 59 bays in 11 AMC structures; police
 cars only at the police station) with no engine, wheels or seats, a flat battery and 60% of fuel; fuel pumps at every gas
-station (half empty, the others with 1 to 4 buckets of lava); lava as a weak engine fuel (0.05); car parts in the
+station (half empty, the others with 1 to 4 buckets of lava); lava as a weak engine fuel (0.05 in 1.0.0); car parts in the
 workshops' loot and a full jerry can at the gas stations; the `/amcv` test commands.
 
 ## 0.9.x — the 1.0.0 work (2026-11-18 to 2026-11-19)

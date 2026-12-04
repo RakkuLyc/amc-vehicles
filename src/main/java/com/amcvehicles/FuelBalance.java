@@ -24,7 +24,7 @@ import java.util.Set;
  */
 public final class FuelBalance {
     /**
-     * Potency of lava as an engine fuel: 0.23 since 1.0.3 (2026-12-04, the user's choice after testing; 0.10 in 1.0.2, 0.05 from 0.7.12 to 1.0.1). Before:
+     * Potency of lava as an engine fuel: 0.23 since 1.0.1 (2026-12-04, the user's choice after testing; 0.05 from 0.7.12 to 1.0.0). Before:
      * 0.35 in 0.6.0 to 0.7.4, none in 0.7.5 to 0.7.8, 0.60 in 0.7.9, 0.45 in 0.7.10, 0.35 in 0.7.11.
      */
     public static final double LAVA = 0.23;
