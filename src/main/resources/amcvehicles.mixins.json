@@ -4,7 +4,8 @@
   "package": "com.amcvehicles.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ConfigSystemMixin"
+    "ConfigSystemMixin",
+    "PartEngineMixin"
   ],
   "injectors": {
     "defaultRequire": 1

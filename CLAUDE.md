@@ -25,8 +25,8 @@ models**: Mercedes 230, Mustang 69 and Scout of the Official Pack (`mtsofficialp
 Highwayman and Station Wagon of the **Official Automobile Pack** (OAmP, mod id `oamp`, a required dependency).
 
 ## The user's decisions (2026-11-16)
-- **State of the Mercedes, always**: no engine, no wheels, no seats, **15% of gasoline** (10% until 0.7.3; raised at
-  the user's request on 2026-11-17), **speedometer (km/h) and fuel gauge** on the dashboard.
+- **State of the Mercedes, always**: no engine, no wheels, no seats, **60% of gasoline** (10% until 0.7.3, 15% from 0.7.4 to
+  1.0.2; 60% since 1.0.3, the user's request on 2026-12-04), **speedometer (km/h) and fuel gauge** on the dashboard.
 - **Drawn**: hood open and trunk open (each separately; 50% each, my value, to be confirmed) and **each side door open
   or closed, 50% the left and 50% the right, separately** (the user's request, 2026-11-16).
 - **Colours**: the 15 civilian ones drawn with the same chance; `_police` and `_police2` **only at the police station**
@@ -131,6 +131,14 @@ the e-mail) until GitHub Support removes them.
 **Pending (2026-11-16):** the diagnosis of Immersive Vehicles' problems (sound and fuel, `docs/diagnostic_iv.md`) was
 left pending by the user (it waits for his tests and his 4 answers; no fix proposed). Lava at 0.35 was removed in 0.7.5
 (2026-11-17), but the `mtsconfig.json` of his instance kept 0.35 written by IV: see "Balance".
+
+## 1.0.3 (2026-12-04, tested and approved by the user)
+- Cars spawn with **60%** of the tank (`Vehicles.FUEL_FRACTION`); lava potency **0.23** (`FuelBalance.LAVA`, the user's choice
+  after testing the temporary jars 0.65, 0.31 and 0.23; the analysis is in `docs/consumo_proposta.md`, measured with
+  `tools/medidas/Meas2.java`: highways of AMC 2.0.0 median 1,342 blocks, ~2,191 by road centre to centre; ~20 buckets of fuel
+  per city). `EngineBalance` + `mixin/PartEngineMixin`: M102, FE428, AMC I4 and Escargot I6 at the V8's 1.4 consumption.
+- Left for the user to test (2026-12-04): the wheel damage to mobs (IV: `wheelDamageFactor x velocity x mass / 1000` per wheel,
+  with the vanilla hurt cooldown; nothing changed in the mod).
 
 ## Models (`Cars`, `Vehicles`; stage 5)
 - **Table** (`Cars.java`, no Minecraft classes): for each model the key of the commands, the pack and the name, the

@@ -20,7 +20,7 @@ installed get cars and fuel pumps; for an area generated before, an operator can
 - **Cars**: 9% chance in each of the 59 parking bays of 11 AMC structures (on average ~3.4 cars per city). 8 models
   with the same chance (Mercedes 230, Mustang 69, Scout, Cagouille, Camaro, Escargot, Highwayman, Station Wagon), then a
   colour; police cars only at the police station (and only police cars there). Every car is abandoned: no engine, no
-  wheels, no seats, a flat battery (a jumper pack is needed), 15% of its tank, only a speedometer and a fuel gauge;
+  wheels, no seats, a flat battery (a jumper pack is needed), 60% of its tank, only a speedometer and a fuel gauge;
   hood, trunk and each door open or closed at random.
 - **Fuel pumps** at every gas station (8, or 2 at the small one): half are empty, the others hold 1 to 4 buckets of lava.
 - **Lava is a weak fuel**: it goes 5% as far as normal in Immersive Vehicles (the mod sets this in memory when a world

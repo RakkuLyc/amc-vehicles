@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 /**
  * Keeps the mod's lava potency out of IV's config file: IV saves {@code config/mtsconfig.json} while a world is open
  * (its controls and config screens, and when a player joins for the first time), and that save used to write the
- * mod's in-memory 0.05. Around every save, IV's own values are put back in memory, then the mod's again.
+ * mod's in-memory 0.23. Around every save, IV's own values are put back in memory, then the mod's again.
  */
 @Mixin(value = ConfigSystem.class, remap = false)
 public abstract class ConfigSystemMixin {

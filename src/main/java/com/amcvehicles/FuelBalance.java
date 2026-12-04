@@ -19,15 +19,15 @@ import java.util.Set;
  * {@code FMLLoadCompleteEvent}), so the value is set later, when a server starts (the single player world included: the
  * integrated server shares IV's settings) and, on a client, when it joins a server, and put back when the server stops
  * or the client leaves ({@link #restore}). IV also saves that file when a player changes its controls or its config
- * screen during a game: such a save writes 0.05 to the file (to undo it, edit the file). IV's engines read the map
+ * screen during a game: such a save writes 0.23 to the file (to undo it, edit the file). IV's engines read the map
  * every time they burn fuel ({@code PartEngine}), so the change applies at once.
  */
 public final class FuelBalance {
     /**
-     * Potency of lava as an engine fuel: 0.05 since 0.7.12 (the user's choice after testing it, 2026-11-17). Before:
+     * Potency of lava as an engine fuel: 0.23 since 1.0.3 (2026-12-04, the user's choice after testing; 0.10 in 1.0.2, 0.05 from 0.7.12 to 1.0.1). Before:
      * 0.35 in 0.6.0 to 0.7.4, none in 0.7.5 to 0.7.8, 0.60 in 0.7.9, 0.45 in 0.7.10, 0.35 in 0.7.11.
      */
-    public static final double LAVA = 0.05;
+    public static final double LAVA = 0.23;
     /**
      * IV's fuel types that are not engine fuels and keep lava as it is: its furnace and brewing stand parts (lava 1.0
      * there too; seen in the log of the first run of 0.6.0, which changed them as well).
@@ -43,7 +43,7 @@ public final class FuelBalance {
     /**
      * Puts IV's values back (when the server stops and when a client leaves a server): IV also writes its config file
      * while the game runs (its controls and config screens, ControlSystem and GUIConfig, call saveToDisk), and a save
-     * made while 0.05 is in memory writes it to the file; putting the values back between sessions keeps that window to
+     * made while 0.23 is in memory writes it to the file; putting the values back between sessions keeps that window to
      * the time a world is open.
      */
     static void restore(String when) {
