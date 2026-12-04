@@ -806,7 +806,7 @@ repository.
 - Contents: the four changes of the CHANGELOG (60% tank, lava 0.23, engines at the V8's consumption, wheel damage factor 5.0)
   and the full jerry can at 10% / 5%. During development the work went through the internal numbers 1.0.1, 1.0.2 and 1.0.3
   and the temporary jars (lava 0.65, 0.31, 0.23); the public release is one version, 1.0.1.
-- Tested by the author in the game: lava 0.23 and the engines' consumption (temporary jar). Not tested in the game: the
-  wheel damage (5.0), the 60% tank and the jerry can's chance.
+- Tested by the author in the game: lava 0.23 and the engines' consumption (temporary jar); the wheel damage (5.0), told
+  by the author on 2026-12-04 (no figures recorded). Not tested in the game: the 60% tank and the jerry can's chance.
 - Test server (AMC 2.0.0-e8 in `run/mods`): the mod loads; `[AMCV] Lava as a fuel set to 0.23` and `[AMCV] Wheel damage
   factor set to 5.0` at start, both put back at stop; `PartEngineMixin` applied (the exported class has the handler).
