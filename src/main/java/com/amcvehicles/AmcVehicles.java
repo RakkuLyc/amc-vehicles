@@ -23,6 +23,8 @@ public final class AmcVehicles {
         NeoForge.EVENT_BUS.addListener(Generation::onServerStopped);
         NeoForge.EVENT_BUS.addListener((ServerAboutToStartEvent e) -> FuelBalance.apply("server starting"));
         NeoForge.EVENT_BUS.addListener((ServerStoppedEvent e) -> FuelBalance.restore("server stopped"));
+        NeoForge.EVENT_BUS.addListener((ServerAboutToStartEvent e) -> DamageBalance.apply("server starting"));
+        NeoForge.EVENT_BUS.addListener((ServerStoppedEvent e) -> DamageBalance.restore("server stopped"));
         if (FMLEnvironment.dist.isClient()) {
             ClientHooks.register();
         }

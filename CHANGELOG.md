@@ -4,6 +4,7 @@ All dates are 2026. Details and test results of each version: `docs/TESTING.md`.
 
 ## 1.0.3 — 2026-12-04
 - Cars spawn with 60% of their tank (was 15%).
+- Wheel damage to creatures: IV's `damage.wheelDamageFactor` is 5.0 while a server runs with the mod (was 1.0), in memory only like the lava (`DamageBalance`); each wheel hurts a creature it touches by factor x velocity x mass / 1000.
 - Lava as an engine fuel yields 0.23 (was 0.10), chosen by the author after testing.
 - The engines of the Mercedes, Station Wagon, Mustang, Scout, Cagouille, Escargot and Luxorama burn fuel like the V8 of the Camaro and the Highwayman (fuelConsumption 1.4; the Scout's AMC I4 was 0.5, the M102 0.9, the FE428 1.35, the Escargot I6 1.0). A new mixin (`PartEngineMixin`) sets it every time IV loads such an engine.
 

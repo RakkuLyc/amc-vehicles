@@ -1,5 +1,6 @@
 package com.amcvehicles.mixin;
 
+import com.amcvehicles.DamageBalance;
 import com.amcvehicles.FuelBalance;
 import minecrafttransportsimulator.systems.ConfigSystem;
 import org.spongepowered.asm.mixin.Mixin;
@@ -17,10 +18,12 @@ public abstract class ConfigSystemMixin {
     @Inject(method = "saveToDisk", at = @At("HEAD"))
     private static void amcvehicles$beforeSave(CallbackInfo ci) {
         FuelBalance.beforeIvSave();
+        DamageBalance.beforeIvSave();
     }
 
     @Inject(method = "saveToDisk", at = @At("RETURN"))
     private static void amcvehicles$afterSave(CallbackInfo ci) {
         FuelBalance.afterIvSave();
+        DamageBalance.afterIvSave();
     }
 }

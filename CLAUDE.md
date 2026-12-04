@@ -137,8 +137,9 @@ left pending by the user (it waits for his tests and his 4 answers; no fix propo
   after testing the temporary jars 0.65, 0.31 and 0.23; the analysis is in `docs/consumo_proposta.md`, measured with
   `tools/medidas/Meas2.java`: highways of AMC 2.0.0 median 1,342 blocks, ~2,191 by road centre to centre; ~20 buckets of fuel
   per city). `EngineBalance` + `mixin/PartEngineMixin`: M102, FE428, AMC I4 and Escargot I6 at the V8's 1.4 consumption.
-- Left for the user to test (2026-12-04): the wheel damage to mobs (IV: `wheelDamageFactor x velocity x mass / 1000` per wheel,
-  with the vanilla hurt cooldown; nothing changed in the mod).
+- Wheel damage to mobs (IV: `wheelDamageFactor x velocity x mass / 1000` per wheel, with the vanilla hurt cooldown): the mod
+  sets `damage.wheelDamageFactor` to **5.0** in memory (`DamageBalance`, same way as `FuelBalance`; the user's request on
+  2026-12-04, in the same 1.0.3 jar, version kept). Waiting for the user's test of the damage.
 
 ## Models (`Cars`, `Vehicles`; stage 5)
 - **Table** (`Cars.java`, no Minecraft classes): for each model the key of the commands, the pack and the name, the
